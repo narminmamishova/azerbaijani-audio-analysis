@@ -1,5 +1,5 @@
 """
-OGG → WAV converter for the Narmin dataset.
+OGG → WAV converter
 Adapted from: https://github.com/narminmamishova/Convert-Ogg-file-to-Wav-file
 """
 
@@ -76,7 +76,6 @@ def convert_dataset(data_root: Path, wav_root: Path | None = None) -> None:
     print(f'WAV files saved to: {wav_root.resolve()}')
 
 
-# ── CLI usage ──────────────────────────────────────────────────────────
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         print('Usage: python3 convert_ogg_to_wav.py <ogg_dataset_folder> [wav_output_folder]')

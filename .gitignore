@@ -5,11 +5,8 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Audio data
 *.ogg
 *.wav
 *.mp3
 *.flac
-
-# Outputs / results
 outputs/
